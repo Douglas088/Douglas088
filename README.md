@@ -1,4 +1,4 @@
-Olá, meu nome é Douglas Eric, tenho 25 anos e atualmente curso Análise e Desenvolvimento de Sistemas na Estácio. No momento, estou me afogando em Java, tentando sobreviver aos desafios da programação.
+Olá, meu nome é Douglas Roseo, tenho 25 anos e atualmente curso Análise e Desenvolvimento de Sistemas na Estácio. No momento, estou me afogando em Java, tentando sobreviver aos desafios da programação.
 <hr>
 
 <h2 align="center";>Tecnologias</h2>
